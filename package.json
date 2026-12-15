@@ -1,0 +1,14 @@
+{
+  "name": "cacheprobe-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Probe HTTP cache headers for a CSV list of URLs.",
+  "author": "Rachel Keller",
+  "license": "MIT",
+  "scripts": {
+    "start": "node --experimental-strip-types src/cacheprobe.ts",
+    "test": "node --experimental-strip-types --test tests/*.test.ts",
+    "check": "node --experimental-strip-types --check src/cacheprobe.ts && node --experimental-strip-types --check src/parse.ts && node --experimental-strip-types --check tests/cacheprobe.test.ts"
+  }
+}
